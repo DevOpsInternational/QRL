@@ -5,6 +5,11 @@ import argparse
 import faulthandler
 import os
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 from mock import MagicMock
 from twisted.internet import reactor
 from pyqrllib.pyqrllib import hstr2bin, bin2hstr
